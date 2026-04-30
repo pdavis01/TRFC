@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">TRFC</string>
+    <string name="title_android_shell">TRFC Android Shell</string>
+    <string name="backend_status_checking">Backend status: checking...</string>
+    <string name="backend_status_ok">Backend status: online</string>
+    <string name="backend_status_http_error">Backend status: HTTP %1$d</string>
+    <string name="backend_status_unreachable">Backend status: unreachable (%1$s)</string>
 </resources>
