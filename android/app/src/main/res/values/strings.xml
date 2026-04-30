@@ -6,4 +6,10 @@
     <string name="backend_status_ok">Backend status: online</string>
     <string name="backend_status_http_error">Backend status: HTTP %1$d</string>
     <string name="backend_status_unreachable">Backend status: unreachable (%1$s)</string>
+    <string name="location_status_waiting">Location: waiting for permission...</string>
+    <string name="location_status_disabled">Location: permission denied</string>
+    <string name="location_status_ok">Location: %1$.5f, %2$.5f</string>
+    <string name="location_status_ping_ok">Location ping: uploaded</string>
+    <string name="location_status_ping_error">Location ping: HTTP %1$d</string>
+    <string name="location_status_ping_failed">Location ping: failed (%1$s)</string>
 </resources>
