@@ -13,9 +13,21 @@ Lightweight scaffold for an Android Auto app plus a Python backend.
 Android Auto production apps should use native Android tooling.
 Python stays in the backend where it is simple and scalable.
 
+## Development workflow
+
+See `docs/DEV_WORKFLOW.md` for a lightweight two-tool workflow using VS Code and Android Studio.
+
 ## Quick start
 
 ### 1) Backend
+
+Quickest option from repo root:
+
+```powershell
+.\scripts\start-backend.ps1
+```
+
+Manual option:
 
 ```powershell
 cd backend
